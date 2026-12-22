@@ -6,6 +6,11 @@ self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     for (const name of await caches.keys()) if (/^(app|ocr)-/.test(name)) await caches.delete(name);
     await self.registration.unregister();
-    for (const client of await self.clients.matchAll({ type: "window" })) client.navigate(client.url);
+    for (const client of await self.clients.matchAll({ type: "window" })) {
+      // With the same address and a #, the browser would only scroll. The query makes it load the page.
+      const url = new URL(client.url);
+      url.search = "?umzug";
+      client.navigate(url.href);
+    }
   })());
 });
