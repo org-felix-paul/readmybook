@@ -88,15 +88,17 @@ export class Player extends EventTarget {
     URL.revokeObjectURL(this.#url);
     this.#url = URL.createObjectURL(blob);
     this.#audio.src = this.#url;
-    this.#resume = () => this.#audio.play();
+    // A quick pause interrupts play(), which is fine. Refused without a tap:
+    // wait for the play button instead of failing.
+    const start = () => this.#audio.play().catch((error) => {
+      if (error.name === "NotAllowedError") this.#set("paused");
+    });
+    this.#resume = start;
     return new Promise((resolve) => {
       this.#cancel = () => resolve(false);
       this.#audio.onended = () => resolve(true);
       this.#audio.onerror = () => resolve(true); // an unreadable recording does not stop the book
-      this.#audio.play().catch((error) => {
-        // Refused without a tap: wait for the play button instead of failing.
-        if (error.name === "NotAllowedError") this.#set("paused");
-      });
+      start();
     });
   }
 
