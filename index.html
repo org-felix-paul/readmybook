@@ -1,134 +1,120 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ReadMyBook · dSolve</title>
-    <meta
-      name="description"
-      content="ReadMyBook — an AI-based Android app with text recognition that reads a children's book aloud. A small, meaningful project by dSolve."
-    />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="preconnect" href="https://rsms.me/" />
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
-    <link rel="stylesheet" href="styles.css" />
+    <title>ReadMyBook – lass dir deine Lieblingsbücher vorlesen</title>
+    <meta name="description" content="Kinderbücher vorlesen lassen: Seite scannen und zuhören. Mit eigenen Aufnahmen, Aufklebern zum Ausdrucken und Nachtmodus. Kostenlos, ohne Konto, alles bleibt auf deinem Gerät." />
+    <link rel="canonical" href="https://github.felix-paul.de/readmybook/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="ReadMyBook – lass dir deine Lieblingsbücher vorlesen" />
+    <meta property="og:description" content="Kinderbücher vorlesen lassen: Seite scannen und zuhören. Mit eigenen Aufnahmen, Aufklebern zum Ausdrucken und Nachtmodus. Kostenlos, ohne Konto, alles bleibt auf deinem Gerät." />
+    <meta property="og:url" content="https://github.felix-paul.de/readmybook/" />
+    <meta property="og:image" content="https://github.felix-paul.de/readmybook/img/teilen.png" />
+    <link rel="icon" href="img/icon-192.png" />
+    <link rel="apple-touch-icon" href="img/icon-180.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/site.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a href="https://d-solve.de" style="display:flex;align-items:center;gap:.625rem;text-decoration:none;color:inherit">
-          <img src="img/logo.png" alt="dSolve logo" width="36" height="36" />
+        <a class="home" href="./">
+          <img src="img/symbole/logo.svg" alt="" width="36" height="36" />
           <span class="brand">ReadMyBook</span>
         </a>
+        <nav aria-label="Hauptnavigation"><a href="aufkleber/">Aufkleber</a><a href="app/">App öffnen</a></nav>
       </div>
     </header>
 
     <main>
-      <!-- Hero -->
       <section class="hero">
         <div class="wrap">
-          <p class="eyebrow">Android app · AI / ML Kit</p>
+          <p class="eyebrow">Web-App · Kinderbücher vorlesen</p>
           <h1>ReadMyBook</h1>
           <p>
-            An AI-based app with text recognition that reads a children's book aloud. Developed as a
-            complement to a children's book by a private friend, the goal is to let children —
-            especially those with busy parents — independently have a book read to them by scanning
-            a page.
+            Dein Kind hält die Kamera auf eine Buchseite, und die App liest sie vor: mit deiner
+            Stimme, mit der Stimme der Autorin oder des Autors, oder im Nachtmodus mit
+            Beschreibung der Bilder. Kostenlos und ohne Konto.
           </p>
+          <div class="actions">
+            <a class="button" href="app/">App öffnen</a>
+            <a class="button quiet" href="aufkleber/">Aufkleber drucken</a>
+          </div>
         </div>
       </section>
 
-      <!-- Overview + video -->
       <section class="block">
         <div class="wrap">
           <div class="grid-2">
             <div>
+              <h2>Ein Beispielbuch ist schon drin</h2>
               <p>
-                By scanning designated stickers, users can choose between three reading modes. Page
-                recognition uses the text-recognition feature of Android's ML Kit; users can also
-                navigate to the right page with button controls.
+                Öffne die App und drücke auf das grüne Dreieck: Dann liest sie „Mika und die dunkle
+                Lampe“ vor. Mit den Aufklebern wechselt dein Kind zwischen drei Vorlesemodi.
+                Die Seiten erkennt die App am Text. Wer lieber drückt, blättert mit den Pfeilen.
+              </p>
+              <p>
+                Aufnahmen, Fotos und Texte liegen nur in deinem Browser. Jedes Buch kannst du als
+                Datei herunterladen und auf einem anderen Gerät wieder laden.
               </p>
               <p class="credit">
-                Designs of the buttons and graphics were created by
-                <strong>Klarissa Okfen</strong>.
+                Die Symbole und Zeichnungen stammen von <strong>Klarissa Okfen</strong>.
               </p>
             </div>
-
-            <div class="frame">
-              <div class="aspect-video">
-                <iframe
-                  src="https://www.youtube.com/embed/2dvV22lTHV8?si=37XnDg_DxUG7e-Lm"
-                  title="ReadMyBook — app demo video"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen
-                ></iframe>
-              </div>
+            <div class="phones">
+              <img src="img/app.png" width="780" height="1560" alt="Startseite der App: Scannen, Zurück, Vorlesen, Vor, drei Vorlesemodi, Hilfe und eigene Aufnahme" />
+              <img src="img/app-aufnahme.png" width="780" height="1560" alt="Aufnahme in der App: Mikrofon, Wecker für die nächste Seite und Stopp" />
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Three reading modes -->
       <section class="block muted">
         <div class="wrap">
-          <h2>Three reading modes</h2>
+          <h2>Drei Vorlesemodi</h2>
           <div class="modes">
             <figure>
-              <img
-                src="img/autorin-liest.png"
-                alt="ReadMyBook mode 1: the audio recorded by the author is played"
-              />
-              <figcaption>1. The audio recorded by the author is played.</figcaption>
+              <div class="art"><img src="img/symbole/autor.svg" alt="" /></div>
+              <figcaption><h3>Autor*in liest vor</h3><p>Die Aufnahme der Autorin oder des Autors. Gibt es keine, liest die Stimme deines Geräts den erkannten Text.</p></figcaption>
             </figure>
             <figure>
-              <img
-                src="img/Eltern-lesen.png"
-                alt="ReadMyBook mode 2: the audio recorded by the parents is played"
-              />
-              <figcaption>2. The audio recorded by the parents is played.</figcaption>
+              <div class="art"><img src="img/symbole/eltern.svg" alt="" /></div>
+              <figcaption><h3>Meine Eltern lesen mir vor</h3><p>Das, was ihr selbst aufgenommen habt. Auch Oma, Opa oder große Geschwister können lesen.</p></figcaption>
             </figure>
             <figure>
-              <img
-                src="img/nachtmodus.png"
-                alt="ReadMyBook mode 3: the author's audio with audio description, including image descriptions"
-              />
-              <figcaption>
-                3. The author's audio, with audio description (including image descriptions), is
-                played.
-              </figcaption>
+              <div class="art"><img src="img/symbole/nacht.svg" alt="" /></div>
+              <figcaption><h3>Nachtmodus</h3><p>Beschreibt auch die Bilder, damit das Buch zu bleiben kann. Der Bildschirm wird dunkel.</p></figcaption>
             </figure>
           </div>
-
-          <p class="note">
-            Parents can record their own audio and set page transitions, so reading starts from the
-            correct page. Besides recognizing the correct page through text recognition, users can
-            also navigate with button controls.
-          </p>
         </div>
       </section>
 
-      <!-- How it works -->
       <section class="block">
         <div class="wrap">
-          <h2>How it works</h2>
-          <p>The graphic below briefly explains the app's functionality (in German).</p>
-          <figure class="frame" style="margin: 1rem 0 0">
-            <img
-              src="img/readmybook-description.jpg"
-              alt="Diagram explaining the ReadMyBook app functionality, in German"
-            />
-          </figure>
+          <h2>So richtest du ein eigenes Buch ein</h2>
+          <ol class="steps">
+            <li><h3>Fotografieren</h3><p>Jede Seite einmal aufnehmen. Die App liest den Text und erkennt die Seite später daran wieder.</p></li>
+            <li><h3>Vorlesen</h3><p>Mikrofon drücken und loslesen. Vor jeder neuen Seite drückst du auf den Wecker.</p></li>
+            <li><h3>Aufkleben</h3><p>Die drei Aufkleber ausdrucken und vorn ins Buch kleben.</p></li>
+            <li><h3>Zuhören</h3><p>Dein Kind scannt einen Aufkleber oder eine Seite, und das Vorlesen beginnt.</p></li>
+          </ol>
+          <div class="actions">
+            <a class="button" href="app/">App öffnen</a>
+            <a class="button quiet" href="aufkleber/">Aufkleber drucken</a>
+          </div>
         </div>
       </section>
 
-      <!-- Discontinued note -->
-      <section class="discontinued">
+      <section class="block muted">
         <div class="wrap">
-          <span class="pill">⚠ Discontinued</span>
+          <h2>Früher eine Handy-App, heute im Browser</h2>
           <p>
-            <strong>This project has been discontinued.</strong><br />
-            Dieses Projekt wurde eingestellt.
+            ReadMyBook gab es zuerst als Android-App. Diese Web-App ist die Neuauflage mit denselben
+            Symbolen und demselben Aufbau, für Handy, Tablet und Computer.
+            <a href="android-app/">Zur früheren Android-App</a>
           </p>
         </div>
       </section>
@@ -136,9 +122,10 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        ReadMyBook — a project by
-        <a href="https://d-solve.de" target="_blank" rel="noopener noreferrer">d-solve.de</a>.
-        Designs by Klarissa Okfen.
+        <span>ReadMyBook ist ein Projekt von <a href="https://d-solve.de">d-solve.de</a>. Zeichnungen: Klarissa Okfen.</span>
+        <a href="android-app/">Die frühere Android-App</a>
+        <a href="https://d-solve.de/impressum/">Impressum</a>
+        <a href="https://d-solve.de/datenschutz/">Datenschutz</a>
       </div>
     </footer>
   </body>
